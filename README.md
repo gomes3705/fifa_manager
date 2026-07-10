@@ -77,3 +77,4 @@ curl -X POST http://localhost:8080/api/jogador \
 - O arquivo `application.properties` está incluído no `.gitignore` para proteger dados sensíveis.
 - Os arquivos estáticos já estão prontos para serem servidos em `src/main/resources/static`.
 # fifa_manager
+# fifa_manager
