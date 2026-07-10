@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Gestão de Seleções FIFA</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-background"></div>
+  <div class="app-shell">
+    <header class="app-header" data-anim="fade-down">
+      <div class="brand-block">
+        <div class="brand-badge">EA</div>
+        <div>
+          <h1>Gestão de Seleções FIFA</h1>
+          <p>Organize seleções, escalações e táticas antes de qualquer partida.</p>
+        </div>
+      </div>
+
+      <nav class="main-nav" aria-label="Menu principal">
+        <button class="nav-item active">Seleções</button>
+        <button class="nav-item">Elenco</button>
+        <button class="nav-item">Agenda</button>
+        <button class="nav-item">Estatísticas</button>
+      </nav>
+    </header>
+
+    <main class="main-content">
+      <section class="hero-panel" data-anim="fade-up">
+        <div class="hero-copy">
+          <span class="eyebrow">Modo seleções</span>
+          <h2>Gerencie todas as suas seleções com rapidez e estilo.</h2>
+          <p>Crie escalações, acompanhe desempenho e personalize elencos especialmente para o FIFA.</p>
+          <p class="hero-rotator js-typewriter" data-text="Sua seleção perfeita no FIFA|Acompanhe desempenho em tempo real|Domine as partidas com inteligência"></p>
+          <div class="hero-actions">
+            <button class="btn btn-primary btn-animate">Adicionar seleção</button>
+            <button class="btn btn-secondary btn-animate">Importar escalação</button>
+          </div>
+        </div>
+
+        <div class="hero-stats">
+          <article class="stat-card" data-anim="fade-up">
+            <strong data-count="32">0</strong>
+            <span>Seleções</span>
+          </article>
+          <article class="stat-card" data-anim="fade-up">
+            <strong data-count="128">0</strong>
+            <span>Jogadores em destaque</span>
+          </article>
+          <article class="stat-card" data-anim="fade-up">
+            <strong data-count="18">0</strong>
+            <span>Táticas salvas</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="team-section" data-anim="fade-up">
+        <header class="section-header">
+          <h3>Seleções em destaque</h3>
+          <p>Explore seleções prontas para dominar a partida no FIFA.</p>
+        </header>
+
+        <div class="team-grid">
+          <article class="team-card" data-anim="fade-up">
+            <div class="team-badge">BRA</div>
+            <div class="team-details">
+              <h4>Brasil</h4>
+              <p>4-3-3 Ofensivo · Estilo de jogo fluido</p>
+            </div>
+            <div class="team-actions">
+              <span class="team-status">Elenco completo</span>
+              <button class="action-link btn-animate">Editar</button>
+            </div>
+          </article>
+
+          <article class="team-card" data-anim="fade-up">
+            <div class="team-badge">FRA</div>
+            <div class="team-details">
+              <h4>França</h4>
+              <p>4-2-3-1 Equilibrado · Pressão alta</p>
+            </div>
+            <div class="team-actions">
+              <span class="team-status">Tática salva</span>
+              <button class="action-link btn-animate">Visualizar</button>
+            </div>
+          </article>
+
+          <article class="team-card" data-anim="fade-up">
+            <div class="team-badge">ARG</div>
+            <div class="team-details">
+              <h4>Argentina</h4>
+              <p>4-4-2 Tradicional · Velocidade nas alas</p>
+            </div>
+            <div class="team-actions">
+              <span class="team-status">Atualizar</span>
+              <button class="action-link btn-animate">Editar</button>
+            </div>
+          </article>
+
+          <article class="team-card" data-anim="fade-up">
+            <div class="team-badge">ESP</div>
+            <div class="team-details">
+              <h4>Espanha</h4>
+              <p>4-3-3 Possessão · Construção com passes</p>
+            </div>
+            <div class="team-actions">
+              <span class="team-status">Pronto</span>
+              <button class="action-link btn-animate">Detalhes</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="player-panel" data-anim="fade-up">
+        <header class="section-header">
+          <h3>Gerenciar jogadores</h3>
+          <p>Adicione jogadores diretamente ao banco e veja os registros salvos.</p>
+        </header>
+
+        <div class="player-grid">
+          <div class="player-form form-card" data-anim="fade-up">
+            <form id="jogador-form">
+              <div class="form-row">
+                <label for="nome">Nome</label>
+                <input id="nome" name="nome" type="text" placeholder="Nome do jogador" required>
+              </div>
+              <div class="form-row">
+                <label for="posicao">Posição</label>
+                <input id="posicao" name="posicao" type="text" placeholder="Ex: Atacante" required>
+              </div>
+              <div class="form-row">
+                <label for="altura">Altura (m)</label>
+                <input id="altura" name="altura" type="number" step="0.01" placeholder="1.80" required>
+              </div>
+              <div class="form-row">
+                <label for="peso">Peso (kg)</label>
+                <input id="peso" name="peso" type="number" step="0.1" placeholder="75.5" required>
+              </div>
+              <div class="form-row">
+                <label for="clube_atual">Clube atual</label>
+                <input id="clube_atual" name="clube_atual" type="text" placeholder="Clube atual">
+              </div>
+              <div class="form-row">
+                <label for="data_nascimento">Data de nascimento</label>
+                <input id="data_nascimento" name="data_nascimento" type="date">
+              </div>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary btn-animate">Salvar jogador</button>
+              </div>
+            </form>
+            <div id="player-message" class="message-box"></div>
+          </div>
+
+          <div class="player-list-card form-card" data-anim="fade-up">
+            <div class="player-list-header">
+              <h4>Últimos jogadores</h4>
+              <p>Lista atualizada do banco de dados</p>
+            </div>
+            <div id="jogadores-list" class="player-list">
+              Carregando jogadores...
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="control-panel" data-anim="fade-up">
+        <header class="section-header">
+          <h3>Filtros e ajustes rápidos</h3>
+          <p>Selecione confederação, nível e estilo de jogo antes de entrar no FIFA.</p>
+        </header>
+
+        <div class="filter-grid">
+          <div class="filter-card" data-anim="fade-up">
+            <label for="confederation">Confederação</label>
+            <select id="confederation">
+              <option>CONMEBOL</option>
+              <option>UEFA</option>
+              <option>CONCACAF</option>
+              <option>CAC</option>
+              <option>AFC</option>
+              <option>OFC</option>
+            </select>
+          </div>
+          <div class="filter-card" data-anim="fade-up">
+            <label for="playstyle">Estilo de jogo</label>
+            <select id="playstyle">
+              <option>Ofensivo</option>
+              <option>Equilibrado</option>
+              <option>Defensivo</option>
+              <option>Contra-ataque</option>
+            </select>
+          </div>
+          <div class="filter-card" data-anim="fade-up">
+            <label for="team-level">Nível da seleção</label>
+            <select id="team-level">
+              <option>Amador</option>
+              <option>Profissional</option>
+              <option>Elit</option>
+              <option>Lenda</option>
+            </select>
+          </div>
+          <div class="filter-card filter-summary" data-anim="fade-up">
+            <p>Pressione <strong>C + EA</strong> no FIFA para carregar sua seleção favorita diretamente.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="app-footer" data-anim="fade-up">
+      <p>Interface de gerenciamento para o FIFA, criada para facilitar suas partidas e treinos de seleção.</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

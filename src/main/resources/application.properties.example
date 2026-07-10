@@ -1,0 +1,11 @@
+# PostgreSQL datasource configuration example
+spring.datasource.url=jdbc:postgresql://10.24.2.194:5432/futebol
+spring.datasource.username=SEU_USUARIO
+spring.datasource.password=SUA_SENHA
+spring.datasource.driver-class-name=org.postgresql.Driver
+
+spring.jpa.database-platform=org.hibernate.dialect.PostgreSQLDialect
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+
+spring.datasource.hikari.maximum-pool-size=10

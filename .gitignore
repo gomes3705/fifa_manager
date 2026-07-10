@@ -1,0 +1,15 @@
+# Maven
+/target/
+*.log
+
+# IDE
+.vscode/
+*.iml
+.idea/
+
+# Local environment
+/src/main/resources/application.properties
+
+# OS
+.DS_Store
+Thumbs.db
